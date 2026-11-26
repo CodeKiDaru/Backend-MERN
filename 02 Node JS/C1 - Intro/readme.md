@@ -1,1 +1,1 @@
-Go With Notes
+Go With Notes Link (Available in video description link)
